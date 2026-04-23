@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* OftalmoCare design system - Modern clinical (blue/teal). All HSL. */
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 215 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 30% 15%;
+
+    /* Brand: deep clinical blue */
+    --primary: 205 85% 38%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 190 90% 55%;
+
+    /* Secondary: soft teal */
+    --secondary: 185 60% 94%;
+    --secondary-foreground: 200 70% 25%;
+
+    --muted: 210 30% 95%;
+    --muted-foreground: 215 16% 45%;
+
+    --accent: 175 70% 41%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 152 65% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 95% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 25% 90%;
+    --input: 210 25% 90%;
+    --ring: 205 85% 38%;
+
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(205 85% 38%), hsl(190 90% 55%));
+    --gradient-subtle: linear-gradient(180deg, hsl(210 40% 99%), hsl(210 40% 96%));
+    --gradient-accent: linear-gradient(135deg, hsl(175 70% 41%), hsl(190 80% 50%));
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(215 30% 15% / 0.04);
+    --shadow-md: 0 4px 12px -2px hsl(205 60% 30% / 0.08);
+    --shadow-lg: 0 12px 32px -8px hsl(205 60% 30% / 0.15);
+    --shadow-glow: 0 0 32px hsl(190 90% 55% / 0.25);
+
+    /* Sidebar */
+    --sidebar-background: 215 35% 12%;
+    --sidebar-foreground: 210 30% 88%;
+    --sidebar-primary: 190 90% 55%;
+    --sidebar-primary-foreground: 215 35% 12%;
+    --sidebar-accent: 215 30% 18%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 215 30% 20%;
+    --sidebar-ring: 190 90% 55%;
+
+    --transition-base: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 215 35% 8%;
+    --foreground: 210 30% 95%;
+    --card: 215 30% 12%;
+    --card-foreground: 210 30% 95%;
+    --popover: 215 30% 12%;
+    --popover-foreground: 210 30% 95%;
+    --primary: 190 90% 55%;
+    --primary-foreground: 215 35% 12%;
+    --secondary: 215 25% 18%;
+    --secondary-foreground: 210 30% 95%;
+    --muted: 215 25% 16%;
+    --muted-foreground: 215 15% 65%;
+    --accent: 175 70% 45%;
+    --accent-foreground: 215 35% 8%;
+    --destructive: 0 65% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 215 25% 20%;
+    --input: 215 25% 20%;
+    --ring: 190 90% 55%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+}
+
+@layer utilities {
+  .gradient-primary { background: var(--gradient-primary); }
+  .gradient-subtle { background: var(--gradient-subtle); }
+  .gradient-accent { background: var(--gradient-accent); }
+  .shadow-glow { box-shadow: var(--shadow-glow); }
+  .shadow-elegant { box-shadow: var(--shadow-lg); }
+  .transition-base { transition: all var(--transition-base); }
+}

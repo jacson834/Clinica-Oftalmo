@@ -1,0 +1,11 @@
+{
+  "patients": [
+    {
+      "id": "p123",
+      "name": "Maria da Silva",
+      "cpf": "111.222.333-44",
+      "phone": "11999999999",
+      "createdAt": "2024-03-01"
+    }
+  ]
+}
